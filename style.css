@@ -446,3 +446,19 @@ dialog.order .c-reach label.f{grid-column:1/-1}
 .has-sub:hover .submenu{display:block}
 .submenu::before{content:"";position:absolute;left:0;right:0;top:-8px;height:8px}
 @media (max-width:980px){.has-sub:hover .submenu{display:none}.has-sub .submenu.open{display:block}}
+
+/* ---- The Subtle Savour badge (homepage hero) ---- */
+.savour-badge{position:relative;display:inline-flex;flex-direction:column;align-items:center;text-align:center;text-decoration:none;
+  padding:14px 40px 16px;border-radius:50%;overflow:hidden;
+  background:linear-gradient(135deg,#F7E3A6 0%,#D9AA45 42%,#F6DE95 66%,#B9861F 100%);
+  box-shadow:inset 0 0 0 2px rgba(255,255,255,.6),inset 0 0 0 6px rgba(156,112,22,.3),0 8px 22px rgba(156,112,22,.28);
+  transition:transform .2s ease,box-shadow .2s ease}
+.savour-badge:hover{transform:translateY(-2px) rotate(-1deg);box-shadow:inset 0 0 0 2px rgba(255,255,255,.6),inset 0 0 0 6px rgba(156,112,22,.3),0 12px 28px rgba(156,112,22,.36)}
+.savour-badge:focus-visible{outline:3px solid #9E1B2A;outline-offset:4px}
+.savour-badge::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);animation:sb-shine 4.5s ease-in-out infinite}
+@keyframes sb-shine{0%,60%{left:-60%}100%{left:130%}}
+@media (prefers-reduced-motion:reduce){.savour-badge::after{animation:none;display:none}.savour-badge{transition:none}}
+.sb-new{font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#6B3A10}
+.sb-name{font-family:'Lobster Two',cursive;font-style:italic;font-weight:700;font-size:clamp(26px,3.2vw,34px);line-height:1.15;color:#5A2B0C;text-shadow:0 1px 0 rgba(255,255,255,.55)}
+.sb-line{font-size:13px;font-weight:700;color:#6B3A10}
+@media (max-width:480px){.savour-badge{padding:12px 28px 14px}.sb-line{font-size:12px}}

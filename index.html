@@ -1,3 +1,4 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1"><style>:root{color-scheme:light}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <!doctype html>
 <html lang="en">
 <head>
@@ -7,7 +8,7 @@
 <meta name="description" content="Handmade clay charms, 3D portraits, pet figurines and corporate gifts by a mother-daughter trio. 7,000+ pieces shipped across India.">
 <link rel="icon" href="images/logo/tss-logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Nunito+Sans:wght@400;600;700;800&family=Lobster+Two:ital,wght@1,700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <script src="products.js" defer></script>
 <script src="site.js" defer></script>
@@ -23,7 +24,10 @@
       <li><a href="index.html" aria-current="page">Home</a></li>
       <li><a href="about.html">About us</a></li>
       <li><a href="shop.html">Shop</a></li>
-      <li><a href="custom.html">Customise</a></li>
+      <li class="has-sub">
+        <button type="button" class="sub-toggle" aria-expanded="false" aria-controls="custom-sub">Customise <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+        <ul id="custom-sub" class="submenu"><li><a href="custom.html">Charms</a></li><li><a href="figurines.html">Figurines &amp; portraits</a></li><li><a href="decor.html">Home décor</a></li></ul>
+      </li>
       <li><a href="help.html">Still deciding</a></li>
     </ul>
   </nav>
@@ -32,6 +36,11 @@
 <section class="hero">
   <img class="sparkle" src="images/logo/sparkle-accent.png" alt="" style="right:2%;top:-8px">
   <div>
+    <a class="savour-badge" href="savour/index.html">
+      <span class="sb-new">New · from our kitchen</span>
+      <span class="sb-name">The Subtle Savour</span>
+      <span class="sb-line">Winter laddoos in A2 Gir cow ghee <span aria-hidden="true">→</span></span>
+    </a>
     <h1>Where memories come alive in clay</h1>
     <p>Charms, figurines and portraits, handcrafted by a mother and her two daughters.</p>
     <a class="howlink" href="how.html">New here? See how ordering works <span aria-hidden="true">→</span></a>
@@ -123,7 +132,7 @@
   <div class="wrap">
     <div class="cols">
       <div style="flex:1 1 260px"><div class="display" style="font-weight:800;font-size:24px;color:#fff">The Subtle Side</div><span style="max-width:340px">Where memories come alive in clay. Handmade in India since 2020.</span></div>
-      <div><span class="t">Shop</span><a href="shop.html">Charms</a><a href="figurines.html">Figurines &amp; portraits</a><a href="decor.html">Home décor</a><a href="business.html">For businesses</a></div>
+      <div><span class="t">Shop</span><a href="shop.html">Charms</a><a href="figurines.html">Figurines &amp; portraits</a><a href="decor.html">Home décor</a><a href="business.html">For businesses</a><a href="savour/index.html" style="color:#F4D98B">The Subtle Savour (laddoos)</a></div>
       <div><span class="t">Order</span><a href="custom.html">Customise</a><a href="help.html">Help me decide</a><a href="how.html">How it works</a><a href="faq.html">FAQs</a></div>
       <div><span class="t">Help</span><a href="policies.html#shipping">Shipping &amp; delivery</a><a href="policies.html#refunds">Refunds &amp; cancellations</a><a href="policies.html#terms">Terms &amp; privacy</a></div>
       <div><span class="t">Say hello</span><a href="about.html">About us</a><a href="https://www.instagram.com/thesubtle.side/">Instagram @thesubtle.side</a><a href="mailto:thesubtleside@gmail.com">thesubtleside@gmail.com</a></div>
@@ -136,3 +145,5 @@
 
 </body>
 </html>
+
+</body></html>
